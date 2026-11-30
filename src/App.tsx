@@ -51,6 +51,12 @@ const MinaSystemPage = lazy(() =>
   })),
 );
 
+const HorusSystemPage = lazy(() =>
+  import("./pages/HorusSystemPage").then((module) => ({
+    default: module.HorusSystemPage,
+  })),
+);
+
 function App({ authResult }: { authResult: AuthResult }) {
   const currentPath = window.location.pathname.replace(/\/+$/, "") || "/";
 
@@ -113,6 +119,14 @@ function App({ authResult }: { authResult: AuthResult }) {
     return (
       <Suspense fallback={<PageLoadingFallback />}>
         <HorusInvitationPage />
+      </Suspense>
+    );
+  }
+
+  if (currentPath === "/horus-system") {
+    return (
+      <Suspense fallback={<PageLoadingFallback />}>
+        <HorusSystemPage />
       </Suspense>
     );
   }

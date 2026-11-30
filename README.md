@@ -30,6 +30,7 @@ Completed MVP sections:
 - Contact section with real links
 - Custom domain and SSL enabled
 - Dedicated M.I.N.A System product landing page
+- H.O.R.U.S System product landing page with English and Arabic content
 - Mina System privacy and account deletion pages
 - Mina System auth confirmation and reset password pages
 - H.O.R.U.S System auth confirmation and reset password pages
@@ -45,6 +46,12 @@ M.I.N.A System routes:
 - `/mina-system/account-deletion`
 
 The product page displays the current platform availability accurately. Microsoft Store, Google Play, and Apple App Store buttons remain disabled until an official public listing URL is available.
+
+H.O.R.U.S System product route:
+
+- `/horus-system` — product overview, actual redacted Windows screenshots, illustrative multi-device artwork, download status and legal/support links.
+
+Store status and URL are maintained together in `src/features/horus-product/presentation/horusProductContent.ts`. Windows publishing and Android closed testing are distinct from public availability. Leave download links inactive until their official destination is confirmed. The page is informational, not a browser version of the native app. The public screenshot copies are derived from demo Windows captures in the H.O.R.U.S application repository, cropped and permanently redacted; do not publish the original files with personal information. Tablet/phone device artwork is illustrative, not a native screenshot.
 
 ## Auth Link Pages
 
