@@ -51,7 +51,7 @@ H.O.R.U.S System product route:
 
 - `/horus-system` — product overview, actual redacted Windows screenshots, illustrative multi-device artwork, download status and legal/support links.
 
-Store status and URL are maintained together in `src/features/horus-product/presentation/horusProductContent.ts`. Windows publishing and Android closed testing are distinct from public availability. Leave download links inactive until their official destination is confirmed. The page is informational, not a browser version of the native app. The public screenshot copies are derived from demo Windows captures in the H.O.R.U.S application repository, cropped and permanently redacted; do not publish the original files with personal information. Tablet/phone device artwork is illustrative, not a native screenshot.
+Store status and URL are maintained together in `src/features/horus-product/presentation/horusProductContent.ts`. Windows publishing and Android closed testing are distinct from public availability. The official Microsoft Store listing link is enabled (publishing status is not a claim of public availability). The Google Play button remains disabled with Coming soon until public release. The page is informational, not a browser version of the native app. The public screenshot copies are derived from demo Windows captures in the H.O.R.U.S application repository, cropped and permanently redacted; do not publish the original files with personal information. Tablet/phone device artwork is illustrative, not a native screenshot.
 
 ## Auth Link Pages
 

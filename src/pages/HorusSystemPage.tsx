@@ -128,7 +128,7 @@ export function HorusSystemPage() {
                   </div>
                   <h3>{copy.platform[platform]}</h3>
                   <p>{copy.storeDescription[platform]}</p>
-                  {url && status !== "publishing" ? (
+                  {url ? (
                     <a className="btn btn-primary" href={url} target="_blank" rel="noopener noreferrer">
                       {status === "closed-testing" ? copy.testerOnly : copy.publicDownload} — {copy.store[platform]}
                     </a>

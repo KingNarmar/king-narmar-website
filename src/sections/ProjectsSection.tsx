@@ -1,9 +1,8 @@
 import "./ProjectsSection.css";
-import "./ProjectsSectionLinkStates.css";
 
 type ProjectLink = {
   label: string;
-  href?: string;
+  href: string;
 };
 
 type Project = {
@@ -51,7 +50,7 @@ const PROJECTS: Project[] = [
     technology: ["Flutter", "Dart", "Drift", "SQLite", "PDF Reports"],
     value:
       "Saved 10+ manual hours weekly and improved accountability for 200+ tools through clear custody records.",
-    links: [{ label: "Demo unavailable" }],
+    links: [],
   },
   {
     title: "Excel Workforce Scheduler",
@@ -63,7 +62,7 @@ const PROJECTS: Project[] = [
     technology: ["Excel", "VBA", "UserForms", "Automation", "Reports"],
     value:
       "Helps teams reduce scheduling mistakes, detect shortages, and distribute work fairly across equivalent workers.",
-    links: [{ label: "Download unavailable" }],
+    links: [],
   },
 ];
 
@@ -128,19 +127,15 @@ export function ProjectsSection() {
                 ))}
               </div>
 
-              <div className="project-links" aria-label={`${project.title} links`}>
-                {project.links.map((link) =>
-                  link.href ? (
+              {project.links.length > 0 && (
+                <div className="project-links" aria-label={`${project.title} links`}>
+                  {project.links.map((link) => (
                     <a key={link.label} href={link.href}>
                       {link.label}
                     </a>
-                  ) : (
-                    <span className="project-link-unavailable" key={link.label}>
-                      {link.label}
-                    </span>
-                  ),
-                )}
-              </div>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>

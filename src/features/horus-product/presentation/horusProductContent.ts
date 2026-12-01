@@ -5,7 +5,7 @@ type StoreRelease = { platform: Platform; status: ReleaseStatus; url: string | n
 
 // Set a verified official store URL and its actual status together.
 export const HORUS_RELEASES: readonly StoreRelease[] = [
-  { platform: "windows", status: "publishing", url: null },
+  { platform: "windows", status: "publishing", url: "https://apps.microsoft.com/detail/9P74DKR6BX2Q" },
   { platform: "android", status: "closed-testing", url: null },
 ];
 
@@ -39,7 +39,7 @@ export const PRODUCT_COPY = {
       windows: "Desktop and laptop experience for transport and finance teams.",
       android: "Adaptive phone and tablet experience for compatible Android devices.",
     },
-    pending: "Official download link pending",
+    pending: "Coming soon",
     testerOnly: "Join closed testing",
     publicDownload: "Open official store",
     solutionHeading: "One connected operating workflow.",
@@ -70,7 +70,7 @@ export const PRODUCT_COPY = {
     },
     viewImage: "Open screenshot in a new tab",
     availabilityHeading: "Choose your platform.",
-    availabilityNote: "Download links are enabled only when their official destination and availability are confirmed. Android closed testing is not a public release.",
+    availabilityNote: "Visit the official Microsoft Store listing to check Windows availability. Android is in closed testing; public Google Play downloads are coming soon.",
     ios: "iOS is not part of the current release.",
     safetyNote: "During the initial rollout, avoid uploading real identity documents or other sensitive files until the planned access-control update is available.",
     supportHeading: "Product support & legal information.",
@@ -101,7 +101,7 @@ export const PRODUCT_COPY = {
       windows: "تجربة مكتبية وعلى الحاسوب المحمول لفرق التشغيل والإدارة المالية.",
       android: "واجهة متكيفة للهواتف والأجهزة اللوحية المتوافقة مع Android.",
     },
-    pending: "رابط التحميل الرسمي قيد الإضافة",
+    pending: "قريبًا",
     testerOnly: "الانضمام إلى الاختبار المغلق",
     publicDownload: "فتح المتجر الرسمي",
     solutionHeading: "دورة تشغيل متكاملة في مكان واحد.",
@@ -132,7 +132,7 @@ export const PRODUCT_COPY = {
     },
     viewImage: "افتح الصورة في علامة تبويب جديدة",
     availabilityHeading: "اختر منصتك.",
-    availabilityNote: "يتم تفعيل روابط التحميل بعد التأكد من الرابط الرسمي وحالة الإتاحة. اختبار Android المغلق ليس إصداراً عاماً.",
+    availabilityNote: "يمكنك زيارة صفحة التطبيق الرسمية على Microsoft Store للتحقق من توفر إصدار Windows. إصدار Android في مرحلة الاختبار المغلق، وسيُتاح التحميل العام قريبًا.",
     ios: "إصدار iOS ليس ضمن الإصدار الحالي.",
     safetyNote: "خلال فترة الإطلاق الأولى، تجنب رفع مستندات الهوية الحقيقية أو الملفات الحساسة الأخرى حتى يتوفر تحديث التحكم في الوصول المخطط له.",
     supportHeading: "دعم المنتج والمعلومات القانونية.",
