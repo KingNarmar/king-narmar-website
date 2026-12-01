@@ -10,6 +10,7 @@ on:
       - "src/sections/ProjectsSection.tsx"
       - "public/assets/horus/**"
       - ".github/workflows/horus-product-page.yml"
+      - "tests/horusProductBrowser.mjs"
 permissions:
   contents: read
 jobs:
@@ -24,3 +25,6 @@ jobs:
       - run: npm ci
       - run: npm run lint
       - run: npm run build
+
+      - name: Browser smoke — responsive product and project links
+        run: node tests/horusProductBrowser.mjs
