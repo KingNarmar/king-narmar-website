@@ -1,9 +1,8 @@
 import "./ProjectsSection.css";
-import "./ProjectsSectionLinkStates.css";
 
 type ProjectLink = {
   label: string;
-  href?: string;
+  href: string;
 };
 
 type Project = {
@@ -30,6 +29,18 @@ const PROJECTS: Project[] = [
     links: [{ label: "Explore M.I.N.A System", href: "/mina-system" }],
   },
   {
+    title: "H.O.R.U.S System",
+    subtitle: "Heavy Operations & Route Unified System",
+    problem:
+      "Transport teams need one reliable view of trips, fleet availability, drivers, expenses, and customer accounts.",
+    solution:
+      "A multi-company platform for heavy transport operations, trip management, financial workflows, invoices, and reporting.",
+    technology: ["Flutter", "Dart", "Supabase", "Cubit", "Clean Architecture"],
+    value:
+      "Brings operational and financial records together with adaptive Windows and Android experiences and English and Arabic support.",
+    links: [{ label: "Explore H.O.R.U.S System", href: "/horus-system" }],
+  },
+  {
     title: "Tools Tracking Demo",
     subtitle: "Offline custody tracking for warehouse operations",
     problem:
@@ -39,7 +50,7 @@ const PROJECTS: Project[] = [
     technology: ["Flutter", "Dart", "Drift", "SQLite", "PDF Reports"],
     value:
       "Saved 10+ manual hours weekly and improved accountability for 200+ tools through clear custody records.",
-    links: [{ label: "Demo unavailable" }],
+    links: [],
   },
   {
     title: "Excel Workforce Scheduler",
@@ -51,7 +62,7 @@ const PROJECTS: Project[] = [
     technology: ["Excel", "VBA", "UserForms", "Automation", "Reports"],
     value:
       "Helps teams reduce scheduling mistakes, detect shortages, and distribute work fairly across equivalent workers.",
-    links: [{ label: "Download unavailable" }],
+    links: [],
   },
 ];
 
@@ -75,7 +86,7 @@ export function ProjectsSection() {
 
           <p>
             A showcase of systems built around real business problems: inventory
-            control, tool custody, workforce scheduling, reporting, and automation.
+            control, heavy transport operations, tool custody, workforce scheduling, reporting, and automation.
           </p>
         </div>
 
@@ -116,19 +127,15 @@ export function ProjectsSection() {
                 ))}
               </div>
 
-              <div className="project-links" aria-label={`${project.title} links`}>
-                {project.links.map((link) =>
-                  link.href ? (
+              {project.links.length > 0 && (
+                <div className="project-links" aria-label={`${project.title} links`}>
+                  {project.links.map((link) => (
                     <a key={link.label} href={link.href}>
                       {link.label}
                     </a>
-                  ) : (
-                    <span className="project-link-unavailable" key={link.label}>
-                      {link.label}
-                    </span>
-                  ),
-                )}
-              </div>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>
